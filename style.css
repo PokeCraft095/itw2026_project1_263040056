@@ -2,15 +2,24 @@
 :root {
     --bg-main: #272727;
     --bg-alt: #565656;
+    --bg-alt2: #7E00BA;
+    --bg-alt3: #48006B;
     --nav-bar: #560085;
     --nav-menu: #8400C9;
     --font-1: #f5f5f5;
     --font-2: #00D9FF;
+    --font-3: #B027F5;
+    --font-4: #FFAE00;
 }
 * {
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: var(--font-1);
 }
 
 body {
@@ -87,12 +96,36 @@ body {
     margin-bottom: 10px;
     margin-left: 20px;
     margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
     box-shadow: 0 0 10px black;
 }
 
-.profile-image {
+.main-content h1 {
+    font-size: 40px;
+    color: var(--font-4);
+}
+
+.main-content .bio .profile-image {
     max-width: 200px;
     max-height: 200px;
-    margin-left: 10px;
-    margin-bottom: 10px;
+    flex-shrink: 0;
+}
+
+.statistic-menu {
+    background-color: var(--bg-alt2);
+    border-radius: 5px;
+    line-height: 25px;
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.statistic-menu h2 {
+}
+
+.statistic-menu .web-dev {
+    background-color: var(--bg-alt3);
 }
