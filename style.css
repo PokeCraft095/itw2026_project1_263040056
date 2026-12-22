@@ -6,10 +6,14 @@
     --bg-alt3: #48006B;
     --nav-bar: #560085;
     --nav-menu: #8400C9;
+    --border-color: #3F0054;
+    --border-color2: #DF87FF;
     --font-1: #f5f5f5;
     --font-2: #00D9FF;
     --font-3: #B027F5;
     --font-4: #FFAE00;
+    --font-5: #2776F5;
+    --font-6: #E50707;
 }
 * {
     margin: 0px;
@@ -111,5 +115,74 @@ body {
     max-width: 200px;
     max-height: 200px;
     flex-shrink: 0;
+}
+
+.statistic-menu {
+    background-color: var(--bg-main);
+    padding: 40px;
+    border: 1px solid var(--border-color2);
+    margin-bottom: 60px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px black;
+}
+
+.statistic-menu h2 {
+    text-align: center;
+    color: var(--font-2);
+    text-shadow: 2px 2px 1px var(--font-3);
+    font-size: 40px;
+    background-color: var(--bg-alt2);
+    width: 200px;
+    margin: 20px auto;
+    border-radius: 5px;
+    box-shadow: 0 0 5px black;
+}
+
+.statistic-menu ul {
+    list-style: none;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.statistic-menu ul li {
+    margin-bottom: 10px;
+    padding: 5px;
+    transition: 0.5s;
+}
+
+.statistic-menu ul li:hover {
+    transform: scale(1.04);
+    color: var(--font-4);
+    cursor: pointer;
+}
+
+.statistic-menu .statistic-cat {
+    font-size: 25px;
+}
+
+.sweb {
+    color: var(--font-5);
+}
+.spsd a{
+    color: var(--font-5);
+}
+.sgame a{
+    color: var(--font-3);
+}
+.syt a{
+    color: var(--font-6);
+}
+
+.statistic-menu ul li:nth-child(odd) {
+    background-color: var(--bg-main);
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.statistic-menu ul li:nth-child(even) {
+    background-color: var(--bg-alt3);
+    width: 1000px;
+    margin: 0 auto;
+    border-radius: 6px;
 }
 

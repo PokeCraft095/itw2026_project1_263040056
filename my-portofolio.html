@@ -30,11 +30,11 @@
         <div class="statistic-menu" id="skills">
             <h2>SKILLS</h2>
             <ul>
-                <li>Web Development ¦ I create some Websites for myself such as this website and also clients websites</li>
-                <li>Photography ¦ I also can be a photographer, but since I don't have a camera and my phone camera not as good as Iphone cameras</li>
-                <li>Game Modding ¦ I love playing games, so I tried to modding a game back in 2025, the game called "Hearts of Iron IV"</li>
-                <li>Photoshop Art ¦ This section have a relation to Game Modding, I make some GFX icon from photoshop</li>
-                <li>Youtuber ¦ I have a Youtube Channel that I created since 2025 and until now the average views of my videos is around 700 to 1.2K views</li>
+                <li><div class="statistic-cat sweb">Web Development</div> I create some Websites for myself such as this website and also clients websites</li>
+                <li><div class="statistic-cat sphoto"><a href="#photos">Photography</a></div>I also can be a photographer, but since I don't have a camera and my phone camera not as good as Iphone cameras</li>
+                <li><div class="statistic-cat sgame"><a href="#gamemod">Game Modding</a></div>I love playing games, so I tried to modding a game back in 2025, the game called "Hearts of Iron IV"</li>
+                <li><div class="statistic-cat spsd"><a href="#photoshop">Photoshop Art</a></div>This section have a relation to Game Modding, I make some GFX icon from photoshop</li>
+                <li><div class="statistic-cat syt"><a href="#youtube">Youtuber</a></div>I have a Youtube Channel that I created since 2025 and until now the average views of my videos is around 700 to 1.2K views</li>
             </ul>
         </div>
 
@@ -42,7 +42,7 @@
             <h2>GALLERY</h2>
 
         <!-- Photography -->
-            <div class="gallery-text"><h3>Photos</h3></div>
+            <div class="gallery-text" id="photos"><h3>Photos</h3></div>
             <figure class="photography-item">
                 <img src="assets/img1.jpg" alt="">
                 <figcaption>
@@ -72,11 +72,19 @@
                 </figcaption>
             </figure>
         <!-- Game Modding -->
-            <div class="gallery-text"><h3>Game Mod</h3></div>
-            <figure class="gamemodding-item"></figure>
+            <div class="gallery-text" id="gamemod"><h3>Game Mod</h3></div>
+            <figure class="gamemodding-item">
+                <img src="assets/main.png" alt="">
+            </figure>
+            <figure class="gamemodding-item">
+                <img src="assets/tspteaser.png" alt="" class="teaser-tsp">
+            </figure>
+            <figure class="gamemodding-item">
+                <img src="assets/focus.png" alt="">
+            </figure>
 
         <!-- Photoshop Art -->
-            <div class="gallery-text"><h3>Photoshop Art</h3></div>
+            <div class="gallery-text" id="photoshop"><h3>Photoshop Art</h3></div>
             <figure class="photoshop-item">
                 <img src="assets/artwork.png" alt="">
                 <figcaption>
@@ -89,7 +97,7 @@
             </figure>
 
         <!-- Youtube Videos -->
-            <div class="gallery-text"><h3>Youtube Videos</h3></div>
+            <div class="gallery-text" id="youtube"><h3>Youtube Videos</h3></div>
             <figure class="youtube-item">
                 <img src="assets/video1.webp" alt="">
                 <figcaption class="video-info">
