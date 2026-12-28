@@ -4,6 +4,7 @@
     --bg-alt: #565656;
     --bg-alt2: #7E00BA;
     --bg-alt3: #48006B;
+    --bg-alt4: #1A1A1A;
     --nav-bar: #560085;
     --nav-menu: #8400C9;
     --border-color: #3F0054;
@@ -321,6 +322,50 @@ body {
 }
 
 .gallery-menu:has(.photoshop-item:hover) .photoshop-item:not(:hover) {
+    opacity: 0.5;
+    filter: blur(2px) grayscale(100%);
+}
+
+.gallery-menu .focuses {
+    text-align: center;
+    margin: 10px auto;
+    color: var(--font-2);
+    background-color: var(--bg-alt2);
+    width: 200px;
+    border: 2px solid var(--bg-alt3);
+    box-shadow: 0 0 6px var(--bg-alt3);
+    cursor: default;
+    border-radius: 2px;
+}
+
+.gallery-menu .tfr-item {
+    background-color: var(--bg-alt3);
+    margin: 20px 10px;
+    display: inline-block;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 1px solid var(--bg-alt2);
+
+    transition: 0.5s;
+}
+
+.gallery-menu .tfr-item img {
+    margin: 15px 10px;
+    background-color: var(--bg-alt4);
+    border: 1px solid var(--bg-alt2);
+    box-shadow: 0 0 6px var(--bg-alt2);
+}
+
+.gallery-menu .tfr-item h4 {
+    color: var(--font-2);
+    margin: 5px 10px;
+}
+
+.gallery-menu .tfr-item:hover {
+    transform: scale(1.05);
+}
+
+.gallery-menu:has(.tfr-item:hover) .tfr-item:not(:hover) {
     opacity: 0.5;
     filter: blur(2px) grayscale(100%);
 }
