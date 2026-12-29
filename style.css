@@ -369,3 +369,39 @@ body {
     opacity: 0.5;
     filter: blur(2px) grayscale(100%);
 }
+
+.gallery-menu .youtube-item {
+    background-color: var(--bg-alt3);
+    display: inline-block;
+    margin: 20px 10px;
+    width: 450px;
+    border: 1px solid var(--bg-alt2);
+    box-shadow: 0 0 6px var(--border-color2);
+    border-radius: 2px;
+
+    transition: 0.5s;
+}
+
+.gallery-menu .youtube-item img {
+    margin: 10px auto;
+    border: 2px solid var(--border-color);
+    box-shadow: 0 0 6px var(--border-color2);
+}
+
+.gallery-menu .youtube-item h4 {
+    color: var(--font-4);
+    background-color: var(--bg-alt2);
+}
+
+.gallery-menu .youtube-item:hover {
+    transform: scale(1.05);
+    cursor: default;
+    h4 {
+        color: var(--font-2);
+    }
+}
+
+.gallery-menu:has(.youtube-item:hover) .youtube-item:not(:hover) {
+    opacity: 0.5;
+    filter: blur(2px) grayscale(100%);
+}
