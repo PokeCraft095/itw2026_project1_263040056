@@ -524,3 +524,10 @@ body {
     width: 200px;
     height: 100px;
 }
+
+footer {
+    background-color: var(--bg-alt3);
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+}
