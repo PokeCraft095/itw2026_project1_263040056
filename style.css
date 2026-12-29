@@ -406,6 +406,44 @@ body {
     filter: blur(2px) grayscale(100%);
 }
 
+.contact-menu {
+    text-align: center;
+    display: flex;
+}
+
+.contact-menu .email {
+    background-color: var(--bg-alt3);
+    width: 300px;
+    height: 200px;
+    border: 1px solid var(--bg-alt2);
+}
+
+.contact-menu .email h2 {
+    color: var(--font-3);
+    background-color: var(--border-color);
+}
+
+.contact-menu .input-name {
+    border: 2px solid var(--font-2);
+    padding: 5px;
+    width: 200px;
+    border-radius: 2px;
+}
+
+.contact-menu .btn {
+    background-color: var(--bg-alt2);
+    border: 2px solid var(--font-2);
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 4px;
+    padding: 5px 10px;
+}
+
+.contact-menu img {
+    width: 100px;
+    height: 80px;
+}
+
 .contact-menu .discord {
     display: inline-block;
     position: relative;
