@@ -409,6 +409,7 @@ body {
 .contact-menu {
     text-align: center;
     display: flex;
+    align-items: flex-start;
 }
 
 .contact-menu .email {
@@ -437,6 +438,12 @@ body {
     margin-top: 10px;
     border-radius: 4px;
     padding: 5px 10px;
+}
+
+.contact-menu .social-link {
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
 }
 
 .contact-menu img {
@@ -509,4 +516,11 @@ body {
 
 .contact-menu .steam:hover img:last-child {
     opacity: 1;
+}
+
+.contact-menu .link-p {
+    background-color: var(--bg-alt3);
+    border: 2px solid var(--bg-alt2);
+    width: 200px;
+    height: 100px;
 }
