@@ -405,3 +405,30 @@ body {
     opacity: 0.5;
     filter: blur(2px) grayscale(100%);
 }
+
+.contact-menu .discord {
+    display: inline-block;
+    position: relative;
+
+    transition: 0.5s;
+}
+
+.contact-menu .discord img {
+    display: block;
+}
+
+.contact-menu .discord img:last-child {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+
+    transition: 0.5s;
+}
+
+.contact-menu .discord:hover img:last-child {
+    opacity: 1;
+}
+
+.contact-menu .discord:active {
+    transform: scale(0.90);
+}
