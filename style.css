@@ -16,10 +16,11 @@
     --font-5: #2776F5;
     --font-6: #E50707;
 }
+
 * {
     margin: 0px;
     padding: 0px;
-    box-sizing: border-box;
+    box-sizing: content-box;
 }
 
 html {
@@ -181,14 +182,14 @@ body {
 
 .statistic-menu ul li:nth-child(odd) {
     background-color: var(--bg-main);
-    width: 1000px;
-    margin: 0 auto;
+    width: 100%;
+    margin: 0 auto 10px;
 }
 
 .statistic-menu ul li:nth-child(even) {
     background-color: var(--bg-alt3);
-    width: 1000px;
-    margin: 0 auto;
+    width: 100%;
+    margin: 0 auto 10px;
     border-radius: 6px;
 }
 
