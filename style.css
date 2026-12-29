@@ -409,8 +409,6 @@ body {
 .contact-menu .discord {
     display: inline-block;
     position: relative;
-
-    transition: 0.5s;
 }
 
 .contact-menu .discord img {
@@ -431,4 +429,25 @@ body {
 
 .contact-menu .discord:active {
     transform: scale(0.90);
+}
+
+.contact-menu .youtube {
+    display: inline-block;
+    position: relative;
+}
+
+.contact-menu .youtube img {
+    display: block;
+}
+
+.contact-menu .youtube img:last-child {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+
+    transition: 0.5s;
+}
+
+.contact-menu .youtube:hover img:last-child {
+    opacity: 1;
 }
