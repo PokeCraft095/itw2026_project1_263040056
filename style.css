@@ -451,3 +451,24 @@ body {
 .contact-menu .youtube:hover img:last-child {
     opacity: 1;
 }
+
+.contact-menu .steam {
+    display: inline-block;
+    position: relative;    
+}
+
+.contact-menu .steam img {
+    display: block;
+}
+
+.contact-menu .steam img:last-child {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+
+    transition: 0.5s;
+}
+
+.contact-menu .steam:hover img:last-child {
+    opacity: 1;
+}
